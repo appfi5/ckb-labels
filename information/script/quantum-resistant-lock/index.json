@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema.json",
+  "name": "Quantum-Resistant Lock",
+  "description": "Quantum resistant lock script on CKB, based on NIST FIPS 205 standard.",
+  "rfc": "",
+  "website": "",
+  "sourceUrl": "https://github.com/cryptape/quantum-resistant-lock-script",
+  "deployments": {
+    "mainnet": [
+      {
+        "tag": "",
+        "hashType": "type",
+        "dataHash": "0x49417a0ed39196e8d90d0088ca98bf6b881966ba1c2ea12160ca42141787565e",
+        "typeHash": "0x302d35982f865ebcbedb9a9360e40530ed32adb8e10b42fbbe70d8312ff7cedf",
+        "codeHash": "0x302d35982f865ebcbedb9a9360e40530ed32adb8e10b42fbbe70d8312ff7cedf",
+        "deprecated": false,
+        "cellDeps": []
+      }
+    ],
+    "testnet": [
+    ]
+  }
+}
