@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema.json",
+  "name": "DAO-Vote",
+  "description": "A type script that implement vote by DAO users on CKB.",
+  "rfc": "",
+  "website": "https://docs.ccfdao.org/en/docs/developer-docs/architecture/vote",
+  "sourceUrl": "https://github.com/CCF-DAO1-1/ckb-dao-vote",
+  "deployments": {
+    "mainnet": [
+      {
+        "tag": "",
+        "hashType": "type",
+        "dataHash": "0x563b5254644ff48fe483123c779e07d0f3ea3642da6c782641c6d2ffe2b72e2c",
+        "typeHash": "0x38716b429cb139405d32ff86a916827862b2fa819916894848d8460da8953afb",
+        "codeHash": "0x38716b429cb139405d32ff86a916827862b2fa819916894848d8460da8953afb",
+        "deprecated": false,
+        "cellDeps": []
+      }
+    ],
+    "testnet": [
+      {
+        "tag": "",
+        "hashType": "type",
+        "dataHash": "0x563b5254644ff48fe483123c779e07d0f3ea3642da6c782641c6d2ffe2b72e2c",
+        "typeHash": "0xb140de2d7d1536cfdcb82da7520475edce5785dff90edae9073c1143d88f50c5",
+        "codeHash": "0xb140de2d7d1536cfdcb82da7520475edce5785dff90edae9073c1143d88f50c5",
+        "deprecated": false,
+        "cellDeps": []
+      }
+    ]
+  }
+}
